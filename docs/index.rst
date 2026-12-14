@@ -116,7 +116,6 @@ Thinking about using the Content Cache K8s charm for your next project?
 
 .. toctree::
     :hidden:
-    :maxdepth: 1
 
     Tutorial <tutorial/index>
     How-to guides <how-to/index>
